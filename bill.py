@@ -1,0 +1,11 @@
+print("Welcome to Gokul's Bill Calculator")
+name = input("Customer name: ")
+item = input("Item name: ")
+price = int(input("Price of one item in rupees: "))
+quantity = int(input("How many items: "))
+total = price * quantity
+print("----- BILL -----")
+print("Customer:", name)
+print("Item:", item)
+print("Total: Rs", total)
+print("Thank you!")
